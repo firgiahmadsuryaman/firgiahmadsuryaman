@@ -237,17 +237,8 @@ Creating useful products with a focus on real-world needs.
 
 <div align="center">
 
-<img
-  src="https://github-readme-stats.vercel.app/api?username=firgiahmadsuryaman&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9"
-  width="49%"
-  alt="GitHub Statistics"
-/>
-
-<img
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=firgiahmadsuryaman&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9&langs_count=8"
-  width="49%"
-  alt="Most Used Languages"
-/>
+<img src="./profile/stats.svg" width="49%" alt="GitHub profile statistics" />
+<img src="./profile/top-langs.svg" width="49%" alt="Most used programming languages" />
 
 </div>
 
