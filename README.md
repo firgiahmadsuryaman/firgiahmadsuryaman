@@ -1,8 +1,8 @@
-&#x20;\<div align="center">
+ <div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:070B14,50:101C35,100:1769FF&height=220&section=header&text=FIRGI%20AHMAD%20SURYAMAN&fontSize=38&fontColor=FFFFFF&fontAlignY=40&desc=SOFTWARE%20ENGINEERING%20%2F%2F%20DIGITAL%20PRODUCT%20BUILDING&descSize=12&descAlignY=60&descColor=B9D5FF](https://capsule-render.vercel.app/api?type=rect\&color=0:070B14,50:101C35,100:1769FF\&height=220\&section=header\&text=FIRGI%20AHMAD%20SURYAMAN\&fontSize=38\&fontColor=FFFFFF\&fontAlignY=40\&desc=SOFTWARE%20ENGINEERING%20%2F%2F%20DIGITAL%20PRODUCT%20BUILDING\&descSize=12\&descAlignY=60\&descColor=B9D5FF)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:070B14,50:101C35,100:1769FF&height=220&section=header&text=FIRGI%20AHMAD%20SURYAMAN&fontSize=38&fontColor=FFFFFF&fontAlignY=40&desc=SOFTWARE%20ENGINEERING%20%2F%2F%20DIGITAL%20PRODUCT%20BUILDING&descSize=12&descAlignY=60&descColor=B9D5FF" width="100%" />
 
-\<br/>
+<br/>
 
 # Engineering ideas into reality.
 
@@ -10,13 +10,11 @@
 
 I enjoy transforming ideas into practical digital products through software engineering, problem-solving, and continuous experimentation.
 
-\<br/>
+<br/>
 
+[Portfolio](https://firgiahmad.web.id) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/firgi-ahmad-suryaman-37a00328b/) &nbsp; · &nbsp; [Email](mailto:firgiahmad752@gmail.com)
 
-\
-
-
-\</div>
+</div>
 
 ---
 
@@ -33,9 +31,9 @@ My approach combines practical development, structured problem-solving, and atte
 
 ### 02 / SELECTED WORK
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<table>
+<tr>
+<td width="50%" valign="top">
 
 **01 — MotoLedger Professional**
 
@@ -45,8 +43,8 @@ A motorcycle business management application designed to organize inventory, fin
 
 [Explore repository →](https://github.com/firgiahmadsuryaman/motoledger-professional)
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 **02 — WealthPilot**
 
@@ -56,10 +54,10 @@ A personal finance dashboard project focused on financial tracking, organization
 
 [Explore repository →](https://github.com/firgiahmadsuryaman/wealthpilot-personal-finance-dashboard)
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 **03 — Smart Attendance UTI**
 
@@ -69,8 +67,8 @@ An academic project exploring digital attendance management and application deve
 
 [Explore repository →](https://github.com/firgiahmadsuryaman/smart-attendance-uti)
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 **04 — WisataKu / SaiBumi Explore**
 
@@ -80,40 +78,48 @@ A web project focused on presenting tourism destinations and supporting destinat
 
 [Explore repository →](https://github.com/firgiahmadsuryaman/SaiBumi-Explore)
 
-\</td> \</tr> \</table>
+</td>
+</tr>
+</table>
+
+---
 
 ### 03 / AREAS OF INTEREST
 
-| Focus       | Interests                           |
-| :---------- | :---------------------------------- |
-| Engineering | Software Engineering                |
-| Development | Full-Stack Web Development          |
-| Backend     | Server-side Application Development |
-| Data        | Database Management                 |
-| Products    | Digital Product Development         |
+| Focus | Interests |
+|:---|:---|
+| Engineering | Software Engineering |
+| Development | Full-Stack Web Development |
+| Backend | Server-side Application Development |
+| Data | Database Management |
+| Products | Digital Product Development |
+
+---
 
 ### 04 / GITHUB INSIGHTS
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=firgiahmadsuryaman&show_icons=true&hide_border=true&bg_color=070B14&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github](https://github-readme-stats.vercel.app/api?username=firgiahmadsuryaman\&show_icons=true\&hide_border=true\&bg_color=070B14\&title_color=58A6FF\&icon_color=58A6FF\&text_color=C9D1D9\&rank_icon=github)" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=firgiahmadsuryaman&show_icons=true&hide_border=true&bg_color=070B14&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github" height="165" alt="GitHub statistics" />
 
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=firgiahmadsuryaman&layout=compact&hide_border=true&bg_color=070B14&title_color=58A6FF&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=firgiahmadsuryaman\&layout=compact\&hide_border=true\&bg_color=070B14\&title_color=58A6FF\&text_color=C9D1D9)" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=firgiahmadsuryaman&layout=compact&hide_border=true&bg_color=070B14&title_color=58A6FF&text_color=C9D1D9" height="165" alt="Most used languages" />
 
-\</div>
+</div>
+
+---
 
 ### 05 / CONNECT
 
-\<div align="center">
+<div align="center">
 
 **Open to learning, collaboration, and meaningful opportunities.**
 
-[Portfolio](https://firgiahmad.web.id)   ·   [LinkedIn](https://www.linkedin.com/in/firgi-ahmad-suryaman-37a00328b/)   ·   [Email](mailto\:firgiahmad752@gmail.com)
+[Portfolio](https://firgiahmad.web.id) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/firgi-ahmad-suryaman-37a00328b/) &nbsp; · &nbsp; [Email](mailto:firgiahmad752@gmail.com)
 
-\<br/>
+<br/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:1769FF,100:070B14&height=3&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0:1769FF,100:070B14\&height=3\&section=footer)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1769FF,100:070B14&height=3&section=footer" width="100%" />
 
-\<sub>FROM IDEA TO PRODUCT.   © FIRGI AHMAD SURYAMAN\</sub>
+<sub>FROM IDEA TO PRODUCT. &nbsp; © FIRGI AHMAD SURYAMAN</sub>
 
-\</div>
+</div>
