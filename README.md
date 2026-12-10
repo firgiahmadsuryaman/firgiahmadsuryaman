@@ -1,16 +1,48 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Firgi Ahmad Suryaman 👋</h1>
 
-<!--
-**firgiahmadsuryaman/firgiahmadsuryaman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+  Informatics Student | Aspiring Software Engineer
+</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  I enjoy building practical applications and turning ideas
+  into meaningful digital products.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://firgiahmad.web.id">Portfolio</a> •
+  <a href="https://www.linkedin.com/in/firgi-ahmad-suryaman-37a00328b/">LinkedIn</a> •
+  <a href="mailto:firgiahmad752@gmail.com">Email</a>
+</p>
+
+---
+
+## About Me
+
+- 🎓 Informatics Student at Universitas Teknokrat Indonesia.
+- 💻 Interested in Software Engineering and Web Development.
+- 🚀 Building practical digital products and applications.
+- 📚 Continuously learning and improving my engineering skills.
+
+## Featured Projects
+
+| Project | Description |
+|---|---|
+| MotoLedger Professional | Motorcycle business management application |
+| WealthPilot | Personal finance management dashboard |
+| Smart Attendance UTI | Academic attendance management project |
+| WisataKu | Tourism information and exploration project |
+
+## Areas of Interest
+
+- Software Engineering
+- Full-Stack Web Development
+- Backend Development
+- Database Systems
+- Digital Product Development
+
+---
+
+<p align="center">
+  <i>From Idea to Product.</i>
+</p>
