@@ -237,58 +237,45 @@ Creating useful products with a focus on real-world needs.
 
 <div align="center">
 
-DEVELOPMENT. CONTRIBUTIONS. PROGRESS.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:070B14,50:10213D,100:1769FF&height=75&section=header&text=DEVELOPMENT%20ACTIVITY&fontSize=23&fontColor=FFFFFF&fontAlignY=55" width="100%" />
 
-An overview of my public development work and GitHub activity.
+<br/>
 
-</div>
+<sub>CODE • BUILD • CONTRIBUTE • REPEAT</sub>
 
-<table>
-<tr>
-<td width="50%" align="center">
+<br/><br/>
 
-REPOSITORIES
+<a href="https://github.com/firgiahmadsuryaman">
 
-Explore my projects, source code, and development experiments.
+<img src="https://github-readme-stats.vercel.app/api?username=firgiahmadsuryaman&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github&include_all_commits=true" width="49%" alt="GitHub Statistics" />
 
-VIEW ALL REPOSITORIES →
+</a>
 
-</td>
-<td width="50%" align="center">
+<a href="https://github.com/firgiahmadsuryaman">
 
-CONTRIBUTIONS
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=firgiahmadsuryaman&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=8" width="49%" alt="Most Used Languages" />
 
-Explore my public contribution history and development activity.
+</a>
 
-VIEW CONTRIBUTIONS →
+<br/><br/>
 
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
+CONTRIBUTION ACTIVITY
 
-PROJECTS
+<img src="https://ghchart.rshah.org/1769FF/firgiahmadsuryaman" width="100%" alt="GitHub Contribution Graph" />
 
-Discover applications and products I've been working on.
+<br/><br/>
 
-EXPLORE PROJECTS →
+<a href="https://github.com/firgiahmadsuryaman?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-1769FF?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-</td>
-<td width="50%" align="center">
+<a href="https://github.com/firgiahmadsuryaman?tab=overview">
+<img src="https://img.shields.io/badge/VIEW_CONTRIBUTIONS-172B4D?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-OPEN SOURCE
+<br/><br/>
 
-Explore my public repositories and collaborative work.
-
-EXPLORE GITHUB →
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-Consistent learning. Practical building. Continuous improvement.
+<sub>EVERY COMMIT IS A STEP FORWARD.</sub>
 
 </div>
 
