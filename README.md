@@ -237,17 +237,29 @@ Creating useful products with a focus on real-world needs.
 
 <div align="center">
 
-<sub>A snapshot of my development activity and public repositories.</sub>
+<sub>Development activity, repository statistics, and programming language distribution.</sub>
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=firgiahmadsuryaman&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github&include_all_commits=true" width="49%" />
+<a href="https://github.com/firgiahmadsuryaman">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=firgiahmadsuryaman&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" width="41%" />
+<img src="https://github-readme-stats.vercel.app/api?username=firgiahmadsuryaman&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github&include_all_commits=true" width="49%" alt="GitHub Statistics" />
+
+</a>
+
+<a href="https://github.com/firgiahmadsuryaman">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=firgiahmadsuryaman&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=8" width="41%" alt="Top Programming Languages" />
+
+</a>
 
 <br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=firgiahmadsuryaman&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" width="75%" />
+<a href="https://github.com/firgiahmadsuryaman?tab=repositories">
+
+<img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-1769FF?style=for-the-badge&logo=github&logoColor=white" />
+
+</a>
 
 </div>
 
