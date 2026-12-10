@@ -237,29 +237,58 @@ Creating useful products with a focus on real-world needs.
 
 <div align="center">
 
-<sub>Development activity, repository statistics, and programming language distribution.</sub>
+DEVELOPMENT. CONTRIBUTIONS. PROGRESS.
 
-<br/><br/>
+An overview of my public development work and GitHub activity.
 
-<a href="https://github.com/firgiahmadsuryaman">
+</div>
 
-<img src="https://github-readme-stats.vercel.app/api?username=firgiahmadsuryaman&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github&include_all_commits=true" width="49%" alt="GitHub Statistics" />
+<table>
+<tr>
+<td width="50%" align="center">
 
-</a>
+REPOSITORIES
 
-<a href="https://github.com/firgiahmadsuryaman">
+Explore my projects, source code, and development experiments.
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=firgiahmadsuryaman&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=8" width="41%" alt="Top Programming Languages" />
+VIEW ALL REPOSITORIES →
 
-</a>
+</td>
+<td width="50%" align="center">
 
-<br/><br/>
+CONTRIBUTIONS
 
-<a href="https://github.com/firgiahmadsuryaman?tab=repositories">
+Explore my public contribution history and development activity.
 
-<img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-1769FF?style=for-the-badge&logo=github&logoColor=white" />
+VIEW CONTRIBUTIONS →
 
-</a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+
+PROJECTS
+
+Discover applications and products I've been working on.
+
+EXPLORE PROJECTS →
+
+</td>
+<td width="50%" align="center">
+
+OPEN SOURCE
+
+Explore my public repositories and collaborative work.
+
+EXPLORE GITHUB →
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+Consistent learning. Practical building. Continuous improvement.
 
 </div>
 
